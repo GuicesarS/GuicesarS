@@ -1,80 +1,21 @@
-<h1 align="center">👨‍💻 Guilherme Soares</h1>
-<h3 align="center">Desenvolvedor Back-End • APIs REST • .NET</h3>
+# Guilherme Soares
+**Programador de Software — C# / .NET**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GuicesarS&label=Profile%20views&color=0e75b6&style=flat" alt="GuicesarS" />
-</p>
+Trabalho com foco em backend C#/.NET e estou em evolução para full stack. Tenho mais de dois anos de experiência em TI, do suporte aplicacional à análise de sistemas e automatização de processos. Frequento a formação em Web Full Stack Development na Twofold.
 
----
+## Projetos em destaque
+**[Order Management System](https://github.com/GuicesarS/Order-Management-System-OMS-)**: gestão de encomendas com ASP.NET Core 8 e Angular. Clean Architecture, JWT, testes unitários, Docker e CI/CD.
 
-## 👋 Sobre mim
+**[MyRecipeBook API](https://github.com/GuicesarS/MyRecipeBookApi)**: API de receitas com Google Gemini, login Google, Azure Service Bus e testes unitários e de integração.
 
-Sou um desenvolvedor back-end, focado no ecossistema **C# e .NET**, com experiência prática no desenvolvimento de **APIs REST**, automações e projetos fullstack. Tenho uma base sólida em lógica, integração de sistemas e resolução de problemas, adquirida através de experiências anteriores com suporte técnico e automação.
+**[CodePulse](https://github.com/GuicesarS/CodePulse.API)**: blogue full stack com ASP.NET Core 8, SQL Server e Angular.
 
-Atualmente estou aprofundando meus conhecimentos em **ASP.NET Core**, **Entity Framework Core**, **SQL Server**, testes, Docker e boas práticas de arquitetura. Busco minha primeira oportunidade como **Desenvolvedor Back-End**, onde possa contribuir com soluções reais, aprender com times experientes e evoluir tecnicamente dentro do ecossistema .NET.
+## Tecnologias
+**Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, APIs REST
+**Dados:** SQL Server, MySQL, SQLite
+**Frontend:** HTML, CSS, JavaScript, Angular
+**Ferramentas:** Git, Docker, GitHub Actions, Azure, xUnit
+**Em aprendizagem:** TypeScript, React, Node.js
 
-
----
-
-## 🔧 Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,ts,js,html,css" height="40" />
-  <img src="https://skillicons.dev/icons?i=dotnet,angular,git,linux,docker,azure,postman" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="40" height="40" alt="SQL Server" />
-</p>
-
----
-
-## 🚀 Projetos em Destaque
-
-### 🍳 [My Recipe Book API](https://github.com/GuicesarS/MyRecipeBookApi)
-API para gestão de receitas, desenvolvida com **ASP.NET Core**, **Entity Framework Core** e autenticação JWT. Estruturada em camadas e com foco em organização e boas práticas.
-
----
-
-### 🍽️ [RangoÁgil API](https://github.com/GuicesarS/RangoAgil_WebAPI)
-API REST em **.NET 8**, com CRUD de pratos e categorias, autenticação JWT e arquitetura simples e modular.
-
----
-
-### 📰 [Blog de Notícias – Fullstack](https://github.com/GuicesarS/CodePulse.API)
-Aplicação fullstack com **Angular** no frontend e **.NET 8** no backend, simulando um portal de notícias com autenticação e gestão de conteúdos.
-
----
-
-### 📊 [Automação de Planilhas](https://github.com/GuicesarS/Automacao_Planilhas)
-Scripts em **C#** para automação de processamento de dados, geração de relatórios e integração com APIs, reduzindo tarefas manuais.
-
----
-
-## 📚 Certificações & Cursos
-
-- ✅ ASP.NET Core Web APIs, EF Core, Docker, CI/CD, Scrum, Azure DevOps – Udemy  
-- ✅ C# Programação Orientada a Objetos + Projetos – Udemy  
-- ✅ Minimal APIs com ASP.NET Core – Udemy  
-- ✅ Entity Framework Core Completo – Udemy  
-- ✅ SQL Server Completo – Udemy  
-- ✅ Angular + TypeScript – Udemy  
-
----
-
-## 📈 Atividade no GitHub
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=GuicesarS&theme=tokyo-night)
-
----
-
-## 📬 Contato
-
-📧 **guicesarsosil@gmail.com**  
-💼 **[LinkedIn](https://www.linkedin.com/in/guicesarss/)**  
-📂 **[GitHub](https://github.com/GuicesarS)**
-
----
-
-## 🇺🇸 English Version
-
-I'm a Brazilian back-end developer focused on building REST APIs, automation tools and fullstack applications using **C#**, **.NET**, and **Angular**. I’m currently seeking my first opportunity as a **Junior Back-End Developer**, with hands-on experience in ASP.NET Core, Entity Framework Core, SQL Server and TypeScript.
-
-Fast learner, strong communicator and highly motivated to grow in modern backend development.
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/guicesarss/) · guicesarsosil@gmail.com
